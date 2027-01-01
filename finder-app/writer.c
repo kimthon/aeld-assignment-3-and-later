@@ -38,8 +38,8 @@ int main(int argc, char* argv[])
         return 1;
     }
 
-    // 3. loging result
-    syslog(LOG_USER, "Writing %s to %s", writefile, filedir);
+    // 3. logging result
+    syslog(LOG_DEBUG, "Writing %s to %s", writefile, filedir);
 
     // 4. Close FD
     close(fd);
